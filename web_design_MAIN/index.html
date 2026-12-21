@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        
+        <style>
+            @font-face {
+                font-family: "JostBoldItalic";
+                src: url(./CSS/fonts/Jost/Jost-700-BoldItalic.ttf) format("truetype");
+            }
+            @font-face {
+                font-family: "JostSemi";
+                src: url(./CSS/fonts/Jost/Jost-600-Semi.ttf) format("truetype");
+            }
+            @font-face {
+                font-family: "JostSemiItalic";
+                src: url(./CSS/fonts/Jost/Jost-600-SemiItalic.ttf) format("truetype");
+            }
+            body {
+
+                background-color: #76b5eb;
+                margin: 20px;
+            }
+            h1 {
+                font-family: "JostBoldItalic";
+                color: #0a4b88;
+            }
+            p {
+                font-family: "JostSemi";
+                font-size: 16px;
+                line-height: 1.5;
+                color: #FFFFFF;
+                text-align: left;
+            }
+            ul {
+                font-family: "JostSemiItalic";
+                font-size: 20px;
+                list-style-type: none;
+                padding-left: 20px;
+                text-align: center;
+            }
+            a
+            {
+                text-decoration: none;
+                color: #0a4b88;
+            }
+            a:hover {
+                text-decoration: underline;
+            }
+
+            .logo {
+                display: block;
+                margin: 0 auto;
+                text-align: center;
+                width: 200px;
+                height: 200px;
+            }
+
+            #svgCircle {
+                stroke: white;
+                stroke-width: 5;
+            }
+
+            line {
+                stroke: white;
+                stroke-width: 5;
+            }
+            text {
+                text-anchor: middle;
+                fill: #0a4b88;
+                font-size: 20px;
+                font-family: "JostBoldItalic";
+            }
+            #initials {
+                font-size: 35px;
+                font-weight: bold;
+                font-family: "JostBoldItalic";
+                fill: #ffffff;
+            }
+            rect {
+                stroke: none;
+                fill: #ffffff;
+            }
+            a.darklink :hover {
+                text-decoration: none;
+                fill: #03274a;
+            }
+            a.darklink :active {
+                text-decoration: none;
+                fill: #000000;
+            }
+            a.lightlink :hover {
+                text-decoration: none;
+                fill: #7e7e7e;
+            }
+            a.lightlink :active {
+                text-decoration: none;
+                fill: #000000;
+            }
+
+            #theme-icon{
+                width: 20%;
+                height: 20%;
+                padding-right: 10px;
+            }
+
+            .theme-toggle {
+                display: inline-flex;
+                align-items: center;
+                color: #0a4b88;
+                font-family: "JostSemi";
+                font-size: 20px;
+                background-color: #ffffff;
+                width: 15%;
+            }
+
+            body.dark {
+                background-color: #052440;
+            }
+            h1.dark {
+                color: #ffffff;
+            }
+            p.dark {
+                color: #ffffff;
+            }
+            .theme-toggle.dark {
+                color: #ffffff;
+                background-color: #76b5eb;
+            }
+
+            li.dark {
+                color: #76b5eb;
+            }
+
+        </style>
+    </head>
+    <body>
+        <svg class="logo" width="200" height="200">
+            <a href="https://www.nba.com/knicks/" id="svgCircle" class="darklink"><circle cx="100" cy="100" r="80"/></a>
+            <line x1="0" x2="200" y1="0" y2="200"/>
+            <g transform="rotate(45 100 100)">
+                <rect x="38" y="65" width="125" height="26"/>
+                <a href="https://en.onepiece-cardgame.com" class="lightlink"><text x="100" y="85">Witt Wellons</text></a>
+                <text id="initials" x="96" y="150">WW</text>
+            </g>
+        </svg>
+        <h1>Introduction to Web Design - Witt Wellons</h1>
+        <p class="theme-toggle"><img src="./JavaScriptII/images/dark-theme.svg" alt="Theme Toggle" id="theme-icon">Toggle Theme</p>
+        <p id="dateText">Hi!! I'm Witt and I am a sophmore Game Design BFA learning about Web Design! 
+            My goal with this class is to expand my coding knowledge and make cool websites that I could potentially integrate later with my games.
+        </p>
+        <ul>
+            <li><a href="./me/index.html">HTML</a></li>
+            <li><a href="./CSS/index.html">CSS</a></li>
+            <li><a href="./images/index.html">Raster Graphics</a></li>
+            <li><a href="./SVG/svg.html">Vector Graphics</a></li>
+            <li><a href="./Page Layout/index.html">Website Layout</a></li>
+            <li><a href="./Responsive Layout/index.html">Responsive Design</a></li>
+            <li><a href="./JavaScript/index.html">JavaScript I</a></li>
+            <li><a href="./JavaScriptII/index.html">JavaScript II</a></li>
+            <li><a href="../index.html">Final Project</a></li>
+        </ul>
+        <script src="./Scripts/dateScript.js"></script>
+    </body>
+</html>

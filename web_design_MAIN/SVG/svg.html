@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Witt Wellons SVG Logo</title>
+    <style>
+         @font-face {
+                font-family: "JostBoldItalic";
+                src: url(../CSS/fonts/Jost/Jost-700-BoldItalic.ttf) format("truetype");
+            }
+            @font-face {
+                font-family: "JostSemi";
+                src: url(../CSS/fonts/Jost/Jost-600-Semi.ttf) format("truetype");
+            }
+            @font-face {
+                font-family: "JostSemiItalic";
+                src: url(../CSS/fonts/Jost/Jost-600-SemiItalic.ttf) format("truetype");
+            }
+            body {
+
+                background-color: #76b5eb;
+                margin: 20px;
+            }
+            h1 {
+                font-family: "JostBoldItalic";
+                color: #0a4b88;
+            }
+            p {
+                font-family: "JostSemi";
+                font-size: 16px;
+                line-height: 1.5;
+                color: #FFFFFF;
+                text-align: left;
+            }
+            ul {
+                font-family: "JostSemiItalic";
+                font-size: 20px;
+                list-style-type: none;
+                padding-left: 20px;
+                text-align: center;
+            }
+            a
+            {
+                text-decoration: none;
+                color: #0a4b88;
+            }
+            a:hover {
+                text-decoration: underline;
+            }
+
+            .logo {
+                display: block;
+                margin: 0 auto;
+                text-align: center;
+                width: 200px;
+                height: 200px;
+            }
+
+            circle {
+                stroke: white;
+                stroke-width: 5;
+                fill:#0a4b88;
+            }
+
+            line {
+                stroke: white;
+                stroke-width: 5;
+            }
+            text {
+                text-anchor: middle;
+                fill: #0a4b88;
+                font-size: 20px;
+                font-family: "JostBoldItalic";
+            }
+            #initials {
+                font-size: 35px;
+                font-weight: bold;
+                font-family: "JostBoldItalic";
+                fill: #ffffff;
+            }
+            rect {
+                stroke: none;
+                fill: #ffffff;
+            }
+            a.darklink :hover {
+                text-decoration: none;
+                fill: #03274a;
+            }
+            a.darklink :active {
+                text-decoration: none;
+                fill: #000000;
+            }
+            a.lightlink :hover {
+                text-decoration: none;
+                fill: #7e7e7e;
+            }
+            a.lightlink :active {
+                text-decoration: none;
+                fill: #000000;
+            }
+
+        </style>
+</head>
+<body>
+    <svg class="logo" width="200" height="200">
+            <a href="https://www.nba.com/knicks/" class="darklink"><circle cx="100" cy="100" r="80"/></a>
+            <line x1="0" x2="200" y1="0" y2="200"/>
+            <g transform="rotate(45 100 100)">
+                <rect x="38" y="65" width="125" height="26"/>
+                <a href="https://en.onepiece-cardgame.com" class="lightlink"><text x="100" y="85">Witt Wellons</text></a>
+                <text id="initials" x="96" y="150">WW</text>
+            </g>
+        </svg>
+</body>
+</html>

@@ -195,4 +195,21 @@ li{
     align-items: center;
 }
 
+@media (max-width: 1000px){
+    .bottomBar{
+        display: none;;
+    }
+
+    body{
+        overflow: scroll;
+    }
+    #iconRightColumn{
+        grid-column: 1;
+    }
+
+    #iconContainer{
+        grid-template-columns: 20fr;
+        align-items: center;
+    }
+}
 

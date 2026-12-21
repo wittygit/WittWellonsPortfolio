@@ -1,0 +1,94 @@
+@font-face {
+    font-family: 'Jost-Med';
+    src: url('../fonts/Jost/Jost-500-Medium.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Jost-Bold';
+    src: url('../fonts/Jost/Jost-700-Bold.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Jost-SemiItalic';
+    src: url('../fonts/Jost/Jost-600-SemiItalic.ttf') format('truetype');
+}
+
+body {
+    font-family: 'Jost-Med', sans-serif;
+    margin: 5;
+    padding: 5;
+    background-color: #76b5eb;
+}
+
+.intro-body {
+    font-family: 'Jost-Med', sans-serif;
+    margin: 5;
+    padding: 5;
+    background-color: #9576eb;
+}
+
+h1 {
+    font-family: 'Jost-Bold', sans-serif;
+    color: #ffffff;
+    text-align: center;
+    margin-top: 50px;
+}
+
+ul {
+    list-style-type: none;
+    margin: 5;
+    padding: 5;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.right-links {
+    float: right;
+    text-align: right;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+a{
+    text-decoration: none;
+}
+
+.right-links a:link{
+    display: block;
+    color: #ffffff;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 24px;
+    font-family: 'Jost-SemiItalic', sans-serif;
+}
+
+.right-links a:hover {
+    color: #000000;
+}
+
+.right-links a:active {
+    color: #7f7f7f;
+}
+
+.right-links a:visited {
+    color: #572af9;
+}
+
+
+
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    margin-top: 20px;
+    float: left;
+    border: 5px solid #000000;
+}
+
+img.no-float {
+    float: none;
+    clear: both;
+}
+
+#me-pic {
+    border-radius: 20px;
+    border: 5px solid #ffffff;
+}

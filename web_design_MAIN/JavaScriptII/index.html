@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" lang="en">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The Game Engine Battle</title>
+        <link rel="icon" type="image/x-icon" href="./images/unity-favicon.png">
+        <link rel="stylesheet" href="./styles/style.css">
+    </head>
+    <body class="home">
+        <nav class="hamburger-nav">
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+        <div id="container">
+            <header>
+            <h1><a href="./index.html" id="header-link">Game Engine Battle</a></h1>
+            </header>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="./pages/unity.html" class="bold-links">Unity</a></li>
+                    <li><a href="./pages/unreal.html" class="bold-links">Unreal</a></li>
+                    <li><a href="./pages/godot.html" class="bold-links">Godot</a></li>
+                </ul>
+            </nav>
+            <!-- Got Some help/inspo from this video: https://www.youtube.com/watch?v=aNDqzlAKmZc 
+             for the hamburger menu! also learned from w3schools forums that #! can be a good placeholder link :0-->
+            <div class="menu">
+                <ul class="menu-links">
+                    <li><a href="../index.html" class="bold-links">Main Site Home</a></li>
+                    <li><a href="../Responsive Layout/index.html" class="bold-links">Non-JS Version</a></li>
+                    <li><a href="../Page Layout/index.html" class="bold-links">Non-Responsive Version</a></li>
+                    <li><a href="#!" class="bold-links" id="toggle-images">Toggle Home Page Images Off</a></li>
+                    <li><img src="./images/dark-theme.svg" alt="Theme Toggle" id="theme-icon"></li>
+                </ul>
+            </div>
+            <main>
+                <p>Making games can be a difficult but extremely rewarding task that takes many talented artists, designers, and developers, and frequently many years. Therefore, having tools that help expedite the process and alleviate a lot of the programming you would have to do every single time you make a game, especially alone or in small teams, can be game-changing (pun very much intended). That brings us to the modern game engine, a tool that contains the framework for sprite rendering, some physics, and many powerful tools that I will not go into detail on for now, but each engine's page will have an image that links to the engine's documentation.</p>
+                <p>Thus, the tale of time for indie game developers using engines will forever be what game engine to use. In the past, Unity reigned supreme, but after their controversial 2023 runtime fee and Unreal’s growing dominance in the 3D space, the game engine debate has become quite the dividing one. The most common three groups of developers, and the 3 engines we will look at on this site, are Unity purists who were rejoicing the revocation of said fee, Triple-A style 3D developers who swear by Unreal, and open-source loving Godot users. The true answer, unfortunately, is that they are all amazing and awful for different use cases and preferences. So, this website will have a basic outline of some of the common pros and cons of each of these 3 current most popular engines, and who they are best suited for.</p>
+            </main>
+            <div id="images">
+                <a href="./pages/unity.html" class="image-link">
+                    <img src="./images/unity.svg" alt="Unity Logo">
+                </a>
+                <a href="./pages/unreal.html" class="image-link">
+                    <img src="./images/unreal-engine.svg" alt="Unreal Engine Logo">
+                </a>
+                <a href="./pages/godot.html" class="image-link">
+                    <img src="./images/godot.svg" alt="Godot Logo">
+                </a>
+            </div>
+        </div>
+        <script src="./scripts/behaviour.js"></script>
+    </body>
+</html>
