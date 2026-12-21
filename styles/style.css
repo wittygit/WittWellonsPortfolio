@@ -1,0 +1,117 @@
+@font-face {
+    font-family: 'W95FA';
+    src: url('../fonts/W95FA/W95FA.otf');
+}
+
+html{
+    margin: 0;
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    font-family: 'W95FA';
+    background-color: rgb(3, 82, 156);
+    height: 100vh;
+    overflow: clip;
+    background-image: url('../images/logoWithText.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 40%;
+}
+
+
+
+.window {
+    position: absolute;
+    width: 1000px;
+    height: 700px;
+    border: 1px solid black;
+
+
+    display: grid;
+    grid-template-rows: 24px 1fr;
+    box-shadow: 5px 3px rgba(0, 0, 0, 0.13);
+    background-color: rgb(218, 214, 214);
+
+    overflow: clip;
+}
+
+.window .windowTitle{
+    cursor: move;
+
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    background-color: rgb(133, 131, 131);
+    padding: 1em;
+    border-bottom: 2px solid black;
+    justify-content: space-between;
+}
+
+.window h2{
+    box-shadow: 1px 1px rgba(0, 0, 0, 0.13);
+}
+
+
+#introText p{
+    font-size: 20px;
+    word-spacing: 3px ;
+}
+
+
+
+
+
+
+
+
+.bottomBar{
+    background-color: gray;
+    display: grid;
+    width: 99.25%;
+    position: absolute;
+    bottom: 0px;
+    font-size: 20px;
+    margin-left: 10;
+    grid-template-rows: auto;
+    grid-template-columns: 1fr 20fr 1fr;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+    border-top: 1px solid black;
+    color: white;
+}
+
+.bottomBar a{
+    color: white
+}
+
+.bottomBarList{
+    display: flex;
+    justify-content: space-evenly;
+    grid-column: 2;
+}
+
+
+li{
+    list-style: none;
+}
+
+
+
+#logo{
+    width: 30%;
+    height: auto;
+    grid-column: 1;
+    padding: 1em;
+    border-right: 2px solid black;
+}
+
+#time{
+    grid-column: 3;
+    border-left: 2px solid black;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+
