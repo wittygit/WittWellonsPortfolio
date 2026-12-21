@@ -9,13 +9,103 @@
     <body>
         <div id="iconContainer">
 
+            <div id="iconLeftColumn">
+
+                <div class="iconDiv" id="introTextIcon">
+                    <img src="./images/docIcon.svg" alt="document icon">
+                    <p>intro_text.txt</p>
+                </div>
+                
+                <a href="./pages/page2.html">
+                    <div class="iconDiv" id="page2Icon">
+                        <img src="./images/folderIcon.svg" alt="folder icon">
+                        <p>non_games_page.zip</p>
+                    </div>
+                </a>
+
+                <div class="iconDiv" id="celesteCloneIcon">
+                    <img 
+                        src="./images/gamepad.png"
+                        srcset="./images/gamepad.png 1x, 
+                                ./images/gamepad2x.png 2x"
+                        alt="gamepad icon">
+                    <p>celeste_clone.exe</p>
+                </div>
+
+                <div class="iconDiv" id="illuminateIcon">
+                    <img 
+                        src="./images/gamepad.png"
+                        srcset="./images/gamepad.png 1x, 
+                                ./images/gamepad2x.png 2x"
+                        alt="gamepad icon">
+                    <p>illuminate.exe</p>
+                </div>
+
+                <div class="iconDiv" id="superSumoIcon">
+                    <img 
+                        src="./images/gamepad.png"
+                        srcset="./images/gamepad.png 1x, 
+                                ./images/gamepad2x.png 2x"
+                        alt="gamepad icon">
+                    <p>super_sumo.exe</p>
+                </div>
+
+            </div>
+
+            <div id="iconRightColumn">
+
+                <a href="./pages/page3.html">
+                    <div class="iconDiv" id="page3Icon">
+                        <img src="./images/folderIcon.svg" alt="folder icon">
+                        <p>contacts_and_about.zip</p>
+                    </div>
+                </a>
+
+                <div class="iconDiv" id="dealWithTheDevilsIcon">
+                    <img 
+                        src="./images/gamepad.png"
+                        srcset="./images/gamepad.png 1x, 
+                                ./images/gamepad2x.png 2x"
+                        alt="gamepad icon">
+                    <p>deal_with_the_devils.exe</p>
+                </div>
+
+                <div class="iconDiv" id="reverbRevolverIcon">
+                    <img 
+                        src="./images/gamepad.png"
+                        srcset="./images/gamepad.png 1x, 
+                                ./images/gamepad2x.png 2x"
+                        alt="gamepad icon">
+                    <p>reverb_revolver.exe</p>
+                </div>
+
+                <div class="iconDiv" id="zoomiesIcon">
+                    <img 
+                        src="./images/gamepad.png"
+                        srcset="./images/gamepad.png 1x, 
+                                ./images/gamepad2x.png 2x"
+                        alt="gamepad icon">
+                    <p>zoomies.exe</p>
+                </div>
+
+                 <div class="iconDiv" id="armTightIcon">
+                    <img 
+                        src="./images/gamepad.png"
+                        srcset="./images/gamepad.png 1x, 
+                                ./images/gamepad2x.png 2x"
+                        alt="gamepad icon">
+                    <p>arm_tight.exe</p>
+                </div>
+
+            </div>
+
         </div>
 
         <div class="window" id="introText">
             <div class="windowTitle">
                 <h2>intro.txt</h2>
                 <svg height="32" width="32" xmlns="http://www.w3.org/2000/svg">
-                    <circle id="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
+                    <circle id="introExitButton" class="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
                 </svg>
             </div>
             <div class="windowContent">
@@ -34,11 +124,11 @@
             <div class="windowCorner"></div>
         </div>
 
-        <!-- <div class="window" id="celesteClone">
+        <div class="window unactive" id="celesteClone">
             <div class="windowTitle">
                 <h2>celeste_clone.exe</h2>
                 <svg height="32" width="32" xmlns="http://www.w3.org/2000/svg">
-                    <circle id="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
+                    <circle id="celesteExitButton" class="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
                 </svg>
             </div>
             <div class="windowContent">
@@ -47,13 +137,13 @@
                      Left click to place bubbles, wasd to walk, space to jump, and shift to dash. Everything designed and coded by me! Assets (sounds and art) from spritersresource and are the same as original celeste!</p>
             </div>
             <div class="windowCorner"></div>
-        </div> -->
+        </div>
 
-        <!-- <div class="window" id="illuminate">
+        <div class="window unactive" id="illuminate">
             <div class="windowTitle">
                 <h2>illuminate.exe</h2>
                 <svg height="32" width="32" xmlns="http://www.w3.org/2000/svg">
-                    <circle id="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
+                    <circle id="illuminateExitButton" class="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
                 </svg>
             </div>
             <div class="windowContent">
@@ -61,13 +151,14 @@
                 <p>This is a pinball game I made in unity!! Use A and D to flick the levers! Everything made by me + sounds made in bfxr.</p>
             </div>
             <div class="windowCorner"></div>
-        </div> -->
+        </div>
 
-        <!--<div class="window" id="superSumo">
+
+        <div class="window unactive" id="superSumo">
             <div class="windowTitle">
                 <h2>super_sumo.exe</h2>
                 <svg height="32" width="32" xmlns="http://www.w3.org/2000/svg">
-                    <circle id="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
+                    <circle id="sumoExitButton" class="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
                 </svg>
             </div>
             <div class="windowContent">
@@ -75,13 +166,14 @@
                 <p>This is a 2D platform fighter I coded and designed, with help from my friend Sae who did the art, particles, and helped with UI! It was a demo I made at the beginning of 2026, and then finished more fully with Sae in May! WASD </p>
             </div>
             <div class="windowCorner"></div>
-        </div> -->
+        </div>
 
-        <!-- <div class="window" id="dealWithTheDevils">
+
+        <div class="window unactive" id="dealWithTheDevils">
             <div class="windowTitle">
                 <h2>deal_with_the_devils.exe</h2>
                 <svg height="32" width="32" xmlns="http://www.w3.org/2000/svg">
-                    <circle id="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
+                    <circle id="devilsExitButton" class="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
                 </svg>
             </div>
             <div class="windowContent">
@@ -89,13 +181,14 @@
                 <p>This is an unfinished roguelite demo I made!! WASD to move, left click to attack. Everything coded and designedby me, assets are free off itch and ui assets are made by me!</p>
             </div>
             <div class="windowCorner"></div>
-        </div> -->
+        </div>
 
-        <!-- <div class="window" id="reverbRevolver">
+
+        <div class="window unactive" id="reverbRevolver">
             <div class="windowTitle">
                 <h2>reverb_revolver.exe</h2>
                 <svg height="32" width="32" xmlns="http://www.w3.org/2000/svg">
-                    <circle id="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
+                    <circle id="revolverExitButton" class="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
                 </svg>
             </div>
             <div class="windowContent">
@@ -103,13 +196,14 @@
                 <p>This is an audio game demo made for my audio class finals! The game is coded and designed by me, all the VO is me, and the sounds are edited and set up in fmod by me, but some of them are from our class library and for educational use only! Headphones required! Pan left and right with mouse and left click to shoot the zombies when you hear them getting close!!</p>
             </div>
             <div class="windowCorner"></div>
-        </div> -->
+        </div>
+        
 
-        <!-- <div class="window" id="zoomies">
+        <div class="window unactive" id="zoomies">
             <div class="windowTitle">
                 <h2>cant_stop_the_zoomies.exe</h2>
                 <svg height="32" width="32" xmlns="http://www.w3.org/2000/svg">
-                    <circle id="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
+                    <circle id="zoomiesExitButton" class="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
                 </svg>
             </div>
             <div class="windowContent">
@@ -117,13 +211,14 @@
                 <p>This is one of the first games I made and it was for the code for the cause game jam! Coded and Designed by me, credits in the game!</p>
             </div>
             <div class="windowCorner"></div>
-        </div> -->
+        </div>
 
-        <!-- <div class="window" id="armTight">
+
+        <div class="window unactive" id="armTight">
             <div class="windowTitle">
                 <h2>arm_tight.exe</h2>
                 <svg height="32" width="32" xmlns="http://www.w3.org/2000/svg">
-                    <circle id="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
+                    <circle id="armTightExitButton" class="exitButton" r="12" cx="16" cy="16" fill="red"></circle>
                 </svg>
             </div>
             <div class="windowContent">
@@ -131,13 +226,12 @@
                 <p>This is a baby rythm game I made as a spoof on footloose! Everything coded and designed by me as always and music credited in the game!</p>
             </div>
             <div class="windowCorner"></div>
-        </div> -->
+        </div> 
 
-        <script src="./scripts/behavior.js"></script>
-    </body>
-    <div class="bottomBar">
+
+        <div class="bottomBar">
         <div id="logo">
-            <img src="./images/logo.svg">
+            <img src="./images/logo.svg" alt="my logo icon">
         </div>
         <ul class="bottomBarList">
             <li><a href="mailto:wellonswitt@icloud.com">wellonswitt@icloud.com</li>
@@ -148,4 +242,7 @@
         </ul>
         <div id="time">Time: </div>
     </div>
+    <script src="./scripts/behaviour.js"></script>
+    </body>
+    
 </html>
