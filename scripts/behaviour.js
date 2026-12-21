@@ -9,6 +9,7 @@ let revolverExitButton = document.querySelector("#revolverExitButton");
 let zoomiesExitButton = document.querySelector("#zoomiesExitButton");
 let armTightExitButton = document.querySelector("#armTightExitButton");
 
+
 let introText = document.getElementById('introText');
 let celesteClone = document.getElementById('celesteClone');
 let illuminate = document.querySelector('#illuminate');
@@ -18,6 +19,7 @@ let reverbRevolver = document.querySelector('#reverbRevolver');
 let zoomies = document.querySelector('#zoomies');
 let armTight = document.querySelector('#armTight');
 
+
 let introTextIcon = document.getElementById('introTextIcon');
 let celesteCloneIcon = document.getElementById('celesteCloneIcon');
 let illuminateIcon = document.querySelector('#illuminateIcon');
@@ -26,6 +28,11 @@ let dealWithTheDevilsIcon = document.querySelector('#dealWithTheDevilsIcon');
 let reverbRevolverIcon = document.querySelector('#reverbRevolverIcon');
 let zoomiesIcon = document.querySelector('#zoomiesIcon');
 let armTightIcon = document.querySelector('#armTightIcon');
+
+
+
+
+
 
 function SetTime()
 {
@@ -78,6 +85,8 @@ armTightExitButton.addEventListener('click', function(){
 
 
 
+
+
 introTextIcon.addEventListener('click', function(){
     introText.classList.remove('unactive');
 });
@@ -103,3 +112,4 @@ zoomiesIcon.addEventListener('click', function(){
 armTightIcon.addEventListener('click', function(){
     armTight.classList.remove('unactive');
 });
+
