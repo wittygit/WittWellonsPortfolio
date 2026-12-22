@@ -117,6 +117,10 @@ iframe{
     flex-direction: column;
 }
 
+.iconDiv:hover{
+    color: rgb(104, 180, 250);
+}
+
 /* 
 @media query saying hey if the screen is smaller than the width of the game then link to the itch and turn off iframe and say yo your 
 screen is too small for embed sorry please play on itch!
